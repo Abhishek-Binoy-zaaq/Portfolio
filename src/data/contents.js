@@ -46,13 +46,13 @@ export const ProjectsContent = [
   },
   {
     id: "emotion-recognition",
-    title: "Real-Time Emotion Recognition System",
-    subtitle: "Python, Django, TensorFlow, OpenCV, Keras",
-    highlights: [
-      "Developed a full-stack Django web application capable of processing live webcam video streams for real-time human facial emotion detection.",
-      "Integrated a Convolutional Neural Network (CNN) built with TensorFlow/Keras to accurately classify 7 distinct facial expressions.",
-      "Utilized OpenCV for face detection, image frame extraction, and automated preprocessing, reducing inference latency for live predictions."
-    ],
-    techStack: ["Python", "Django", "TensorFlow", "OpenCV", "Keras", "CNN"]
+  title: "Audience Engagement & Emotion Analytics System",
+  subtitle: "Full-Stack Media & Affective Computing Platform",
+  highlights: [
+    "Architected a full-stack Django platform that analyzes user engagement by capturing periodic webcam snapshots during video playback sessions.",
+    "Integrated the DeepFace framework to classify 7 distinct facial expressions and aggregate emotional telemetry across the entire viewing duration.",
+    "Engineered an automated OpenCV pipeline for client-side frame extraction, face detection, and image preprocessing to deliver end-of-session sentiment reports."
+  ],
+    techStack: ["Python", "Django", "OpenCV", "DeepFace"]
   }
 ];
